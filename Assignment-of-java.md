@@ -1,4 +1,4 @@
-## Classe  in Java:
+## Classe  in Java:-
 A class is a blue print from which individual objects are created.
 Class contain many objects, methods and variables.
    
@@ -12,7 +12,7 @@ A sample of a class is given below:
      }     
   } 
 
-## Dirrerance Between Local and Class variable
+## Dirrerance Between Local and Class variable:-
 Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
 Class variables: Class variables are variables declared with in a class, outside any method, with the static keyword.
 
@@ -30,7 +30,7 @@ Each time a new object is created, at least one constructor will be invoked. The
     }
 
 ## Types of access modifier
-## Access Control Modifiers:
+## Access Control Modifiers:-
 Java provides a number of access modifiers to set access levels for classes, variables, methods and constructors. 
 The four access levels are:
 •	Visible to the package, the default. No modifiers are needed.
@@ -38,7 +38,7 @@ The four access levels are:
 •	Visible to the world (public).
 •	Visible to the package and all subclasses (protected).
 
-## Non Access Modifiers:
+## Non Access Modifiers:-
 Java provides a number of non-access modifiers to achieve many other functionality.
 •	The static modifier for creating class methods and variables
 •	The final modifier for finalizing the implementations of classes, methods, and variables.
