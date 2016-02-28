@@ -2,14 +2,17 @@
 A class is a blue print from which individual objects are created.
 Class contain many objects, methods and variables.
 A sample of a class is given below:
-Publi class Dog{
+    Publi class Dog{
      String color;
     Int age;
     Void barking(){
      }
    Void hungry (){
     }
-} 
+   } 
+
+
+
 ## Dirrerance Between Local and Class variable
 Local variables: Variables defined inside methods, constructors or blocks are called local variables. The variable will be declared and initialized within the method and the variable will be destroyed when the method has completed.
 Class variables: Class variables are variables declared with in a class, outside any method, with the static keyword.
@@ -38,3 +41,4 @@ Java provides a number of non-access modifiers to achieve many other functionali
 ## Getter and Setter:-
 the public setX() and getX() methods are the access point of the instance variable of the class.Normally, these are referred as getter and setter. Therefore any class that wants to access the variables should access them through these getter and setter.
 
+***
